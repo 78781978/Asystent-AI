@@ -1,0 +1,26 @@
+{
+  "name": "vero-lifeos",
+  "private": true,
+  "version": "0.1.0",
+  "description": "VERO LifeOS AI — Your voice. Your life. Your AI.",
+  "packageManager": "pnpm@10.28.0",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "pnpm -r --if-present test",
+    "test:unit": "pnpm --filter @vero/domain --filter @vero/contracts test",
+    "test:integration": "pnpm --filter @vero/api --filter @vero/worker test",
+    "lint": "eslint .",
+    "db:reset:local": "bash scripts/db-reset-local.sh",
+    "dev:api": "pnpm --filter @vero/api dev",
+    "dev:worker": "pnpm --filter @vero/worker dev",
+    "dev:mobile": "pnpm --filter @vero/mobile start"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "eslint": "^9.39.0",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.48.0",
+    "vitest": "^4.0.0"
+  }
+}
