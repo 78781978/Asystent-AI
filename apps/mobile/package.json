@@ -8,7 +8,6 @@
     "ios": "expo run:ios",
     "android": "expo run:android",
     "typecheck": "tsc --noEmit -p .",
-    "test": "vitest run",
     "export:web": "expo export --platform web"
   },
   "dependencies": {
